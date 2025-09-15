@@ -1,0 +1,129 @@
+:root {
+  --bg-primary: #0a0e17;
+  --bg-secondary: #0d121f;
+  --bg-card: #1c2233;
+  --text-primary: #ffffff;
+  --text-secondary: #cfd8e3;
+  --accent: #1f77b4;
+  --success: #4ade80;
+  --highlight: #ffd166;
+  --gradient-start: #1f77b4;
+  --gradient-middle: #4dabf7;
+  --gradient-end: #56ccf2;
+  --border-light: #2a3349;
+  --link-hover: #4dabf7;
+}
+
+/* Base Styles */
+body {
+  font-family: 'Raleway', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  overflow-x: hidden;
+  font-size: 15px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+section {
+  padding: 80px 0;
+  min-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* Section Alternating Backgrounds */
+#about, #skills, #education, #experience, #projects, #contact {
+  background-color: var(--bg-primary);
+}
+
+#skills, #experience {
+  background-color: var(--bg-secondary);
+}
+
+/* Section Titles */
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  display: inline-block;
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+  position: relative;
+  background: linear-gradient(to right, var(--gradient-start), var(--gradient-middle), var(--gradient-end));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.section-title h2::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: -8px;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(to right, var(--gradient-start), var(--gradient-middle), var(--gradient-end));
+}
+
+/* Cards */
+.card {
+  background-color: var(--bg-card);
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 25px;
+  background: linear-gradient(to right, var(--gradient-start), var(--gradient-middle));
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(to right, var(--gradient-middle), var(--gradient-end));
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  color: var(--highlight);
+}
+
+/* Links */
+a {
+  color: var(--accent);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--link-hover);
+}
+
+
